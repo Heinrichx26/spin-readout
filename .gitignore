@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/calibration/
+results/*_smoke.json
+results/reproduction_*.json
+results/circuits/smoke/
+results/submission/

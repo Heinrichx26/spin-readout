@@ -1,0 +1,86 @@
+{
+  "seed": 618057,
+  "outer": {
+    "length": 15,
+    "dimension": 7,
+    "distance": 5,
+    "corrected": 15488
+  },
+  "two_bases": [
+    {
+      "bits": 1,
+      "choices": 4,
+      "cost": 3.540962881555113,
+      "mean_error": 3.3306690738754696e-16,
+      "relative_second_error": 9.992007221626409e-16
+    },
+    {
+      "bits": 2,
+      "choices": 48,
+      "cost": 4.212886311914821,
+      "mean_error": 5.551115123125783e-16,
+      "relative_second_error": 4.440892098500626e-16
+    },
+    {
+      "bits": 3,
+      "choices": 2688,
+      "cost": 8.21878708665403,
+      "mean_error": 9.880984919163893e-15,
+      "relative_second_error": 7.438494264988549e-15
+    }
+  ],
+  "circuits": [
+    {
+      "columns": 2,
+      "payload": 14,
+      "width": 90,
+      "depth": 231,
+      "routing_gates": 4725,
+      "late_gates": 5460,
+      "tested": 16380,
+      "damaged_lanes": {
+        "1": 11655,
+        "2": 4725
+      }
+    },
+    {
+      "columns": 4,
+      "payload": 28,
+      "width": 180,
+      "depth": 508,
+      "routing_gates": 20790,
+      "late_gates": 23970,
+      "tested": 71910,
+      "damaged_lanes": {
+        "1": 51120,
+        "2": 20790
+      }
+    },
+    {
+      "columns": 8,
+      "payload": 56,
+      "width": 360,
+      "depth": 1057,
+      "routing_gates": 86940,
+      "late_gates": 100275,
+      "tested": 300825,
+      "damaged_lanes": {
+        "1": 213885,
+        "2": 86940
+      }
+    },
+    {
+      "columns": 16,
+      "payload": 112,
+      "width": 720,
+      "depth": 2165,
+      "routing_gates": 355320,
+      "late_gates": 409545,
+      "tested": 1228635,
+      "damaged_lanes": {
+        "1": 873315,
+        "2": 355320
+      }
+    }
+  ]
+}

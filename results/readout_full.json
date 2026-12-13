@@ -1,0 +1,468 @@
+{
+  "seed": 413257,
+  "checks": [
+    {
+      "inputs": 1,
+      "outputs": 2,
+      "channel": "symmetric",
+      "supports": 6,
+      "trials": 64,
+      "best_support": [
+        0,
+        3
+      ],
+      "maximum": 0.86,
+      "largest_quantum": 0.8017367978767436,
+      "min_determinantal_gap": 0.03172922489471652,
+      "attained_residual": 0.0
+    },
+    {
+      "inputs": 1,
+      "outputs": 2,
+      "channel": "asymmetric",
+      "supports": 6,
+      "trials": 64,
+      "best_support": [
+        1,
+        2
+      ],
+      "maximum": 0.6008833490739071,
+      "largest_quantum": 0.5611458002306906,
+      "min_determinantal_gap": 0.006887209180077902,
+      "attained_residual": 0.0
+    },
+    {
+      "inputs": 1,
+      "outputs": 2,
+      "channel": "correlated",
+      "supports": 6,
+      "trials": 64,
+      "best_support": [
+        1,
+        3
+      ],
+      "maximum": 0.652248538913879,
+      "largest_quantum": 0.5953286153472639,
+      "min_determinantal_gap": 0.016581475078504493,
+      "attained_residual": 0.0
+    },
+    {
+      "inputs": 1,
+      "outputs": 2,
+      "channel": "zero_entries",
+      "supports": 6,
+      "trials": 64,
+      "best_support": [
+        0,
+        3
+      ],
+      "maximum": 1.0,
+      "largest_quantum": 0.8839298025164517,
+      "min_determinantal_gap": 0.03945135921855136,
+      "attained_residual": 0.0
+    },
+    {
+      "inputs": 1,
+      "outputs": 3,
+      "channel": "symmetric",
+      "supports": 28,
+      "trials": 64,
+      "best_support": [
+        0,
+        7
+      ],
+      "maximum": 0.924327761627907,
+      "largest_quantum": 0.7798227252156882,
+      "min_determinantal_gap": 0.07795193155364821,
+      "attained_residual": 0.0
+    },
+    {
+      "inputs": 1,
+      "outputs": 3,
+      "channel": "asymmetric",
+      "supports": 28,
+      "trials": 64,
+      "best_support": [
+        2,
+        5
+      ],
+      "maximum": 0.8126253606383169,
+      "largest_quantum": 0.6798709738003739,
+      "min_determinantal_gap": 0.06941467575043325,
+      "attained_residual": 0.0
+    },
+    {
+      "inputs": 1,
+      "outputs": 3,
+      "channel": "correlated",
+      "supports": 28,
+      "trials": 64,
+      "best_support": [
+        0,
+        4
+      ],
+      "maximum": 0.8035496398541898,
+      "largest_quantum": 0.6165614827453549,
+      "min_determinantal_gap": 0.08305585743325661,
+      "attained_residual": 0.0
+    },
+    {
+      "inputs": 1,
+      "outputs": 3,
+      "channel": "zero_entries",
+      "supports": 28,
+      "trials": 64,
+      "best_support": [
+        0,
+        4
+      ],
+      "maximum": 1.0,
+      "largest_quantum": 0.8399999208593183,
+      "min_determinantal_gap": 0.07167866895391584,
+      "attained_residual": 0.0
+    },
+    {
+      "inputs": 2,
+      "outputs": 3,
+      "channel": "symmetric",
+      "supports": 70,
+      "trials": 64,
+      "best_support": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "maximum": 0.7271309771309772,
+      "largest_quantum": 0.5808196766593785,
+      "min_determinantal_gap": 0.07635968893700495,
+      "attained_residual": 0.0
+    },
+    {
+      "inputs": 2,
+      "outputs": 3,
+      "channel": "asymmetric",
+      "supports": 70,
+      "trials": 64,
+      "best_support": [
+        1,
+        2,
+        4,
+        7
+      ],
+      "maximum": 0.3542599847460687,
+      "largest_quantum": 0.31171049125354383,
+      "min_determinantal_gap": 0.026498599271700618,
+      "attained_residual": 0.0
+    },
+    {
+      "inputs": 2,
+      "outputs": 3,
+      "channel": "correlated",
+      "supports": 70,
+      "trials": 64,
+      "best_support": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "maximum": 0.4453281469759316,
+      "largest_quantum": 0.3407538766011229,
+      "min_determinantal_gap": 0.041459799443146095,
+      "attained_residual": 0.0
+    },
+    {
+      "inputs": 2,
+      "outputs": 3,
+      "channel": "zero_entries",
+      "supports": 70,
+      "trials": 64,
+      "best_support": [
+        3,
+        4,
+        6,
+        7
+      ],
+      "maximum": 0.8119830331036582,
+      "largest_quantum": 0.5482721260420866,
+      "min_determinantal_gap": 0.11996481914347928,
+      "attained_residual": 0.0
+    },
+    {
+      "inputs": 2,
+      "outputs": 4,
+      "channel": "symmetric",
+      "supports": 1820,
+      "trials": 64,
+      "best_support": [
+        0,
+        3,
+        13,
+        14
+      ],
+      "maximum": 0.7838041886039402,
+      "largest_quantum": 0.5498311232170359,
+      "min_determinantal_gap": 0.15294794684590807,
+      "attained_residual": 0.0
+    },
+    {
+      "inputs": 2,
+      "outputs": 4,
+      "channel": "asymmetric",
+      "supports": 1820,
+      "trials": 64,
+      "best_support": [
+        3,
+        4,
+        9,
+        14
+      ],
+      "maximum": 0.5039166462342966,
+      "largest_quantum": 0.3359460702680428,
+      "min_determinantal_gap": 0.10409396876115695,
+      "attained_residual": 0.0
+    },
+    {
+      "inputs": 2,
+      "outputs": 4,
+      "channel": "correlated",
+      "supports": 1820,
+      "trials": 64,
+      "best_support": [
+        0,
+        11,
+        12,
+        15
+      ],
+      "maximum": 0.5002529806019447,
+      "largest_quantum": 0.3144381946035254,
+      "min_determinantal_gap": 0.08546591762431449,
+      "attained_residual": 0.0
+    },
+    {
+      "inputs": 2,
+      "outputs": 4,
+      "channel": "zero_entries",
+      "supports": 1820,
+      "trials": 64,
+      "best_support": [
+        0,
+        1,
+        4,
+        12
+      ],
+      "maximum": 0.7970632664483674,
+      "largest_quantum": 0.4028567583540308,
+      "min_determinantal_gap": 0.20185588824977396,
+      "attained_residual": 0.0
+    },
+    {
+      "inputs": 3,
+      "outputs": 4,
+      "channel": "symmetric",
+      "supports": 12870,
+      "trials": 64,
+      "best_support": [
+        0,
+        3,
+        5,
+        6,
+        9,
+        10,
+        12,
+        15
+      ],
+      "maximum": 0.6054451038575668,
+      "largest_quantum": 0.4295909598326267,
+      "min_determinantal_gap": 0.10135588691882641,
+      "attained_residual": 0.0
+    },
+    {
+      "inputs": 3,
+      "outputs": 4,
+      "channel": "asymmetric",
+      "supports": 12870,
+      "trials": 64,
+      "best_support": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        11,
+        13,
+        14
+      ],
+      "maximum": 0.30308948767258315,
+      "largest_quantum": 0.22187141095825968,
+      "min_determinantal_gap": 0.058316966884312704,
+      "attained_residual": 0.0
+    },
+    {
+      "inputs": 3,
+      "outputs": 4,
+      "channel": "correlated",
+      "supports": 12870,
+      "trials": 64,
+      "best_support": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        10,
+        14
+      ],
+      "maximum": 0.26083537094404263,
+      "largest_quantum": 0.18631091967590113,
+      "min_determinantal_gap": 0.04230018761792059,
+      "attained_residual": 0.0
+    },
+    {
+      "inputs": 3,
+      "outputs": 4,
+      "channel": "zero_entries",
+      "supports": 12870,
+      "trials": 64,
+      "best_support": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        10,
+        12,
+        14
+      ],
+      "maximum": 0.46956252467400106,
+      "largest_quantum": 0.27899741672966394,
+      "min_determinantal_gap": 0.10509979719562795,
+      "attained_residual": 0.0
+    }
+  ],
+  "noise": 0.125,
+  "window": [
+    {
+      "bits": 37,
+      "outputs": 64,
+      "offset": -1.0,
+      "lower": 0.16168165803924808,
+      "upper": 0.3089987396359427,
+      "gaussian": 0.15865525393145707
+    },
+    {
+      "bits": 29,
+      "outputs": 64,
+      "offset": 0.0,
+      "lower": 0.526648291233538,
+      "upper": 0.72653550104247,
+      "gaussian": 0.5
+    },
+    {
+      "bits": 22,
+      "outputs": 64,
+      "offset": 1.0,
+      "lower": 0.8215330703883463,
+      "upper": 0.949131160305158,
+      "gaussian": 0.8413447460685429
+    },
+    {
+      "bits": 132,
+      "outputs": 256,
+      "offset": -1.0,
+      "lower": 0.15761990441079765,
+      "upper": 0.2570301411178367,
+      "gaussian": 0.15865525393145707
+    },
+    {
+      "bits": 117,
+      "outputs": 256,
+      "offset": 0.0,
+      "lower": 0.504974374419388,
+      "upper": 0.6260053675177162,
+      "gaussian": 0.5
+    },
+    {
+      "bits": 102,
+      "outputs": 256,
+      "offset": 1.0,
+      "lower": 0.837589750280241,
+      "upper": 0.9176899108425196,
+      "gaussian": 0.8413447460685429
+    },
+    {
+      "bits": 497,
+      "outputs": 1024,
+      "offset": -1.0,
+      "lower": 0.16049000778321354,
+      "upper": 0.21475662213681498,
+      "gaussian": 0.15865525393145707
+    },
+    {
+      "bits": 467,
+      "outputs": 1024,
+      "offset": 0.0,
+      "lower": 0.5098770581046175,
+      "upper": 0.5814227600891151,
+      "gaussian": 0.5
+    },
+    {
+      "bits": 438,
+      "outputs": 1024,
+      "offset": 1.0,
+      "lower": 0.837835110224538,
+      "upper": 0.8843556748701044,
+      "gaussian": 0.8413447460685429
+    },
+    {
+      "bits": 1929,
+      "outputs": 4096,
+      "offset": -1.0,
+      "lower": 0.15881974812243532,
+      "upper": 0.1912319725350365,
+      "gaussian": 0.15865525393145707
+    },
+    {
+      "bits": 1870,
+      "outputs": 4096,
+      "offset": 0.0,
+      "lower": 0.4993944853420984,
+      "upper": 0.5424940425497866,
+      "gaussian": 0.5
+    },
+    {
+      "bits": 1810,
+      "outputs": 4096,
+      "offset": 1.0,
+      "lower": 0.8416673679565931,
+      "upper": 0.8689815063061157,
+      "gaussian": 0.8413447460685429
+    },
+    {
+      "bits": 7597,
+      "outputs": 16384,
+      "offset": -1.0,
+      "lower": 0.15888164288330067,
+      "upper": 0.17608963105313727,
+      "gaussian": 0.15865525393145707
+    },
+    {
+      "bits": 7478,
+      "outputs": 16384,
+      "offset": 0.0,
+      "lower": 0.50198435254181,
+      "upper": 0.526593188771849,
+      "gaussian": 0.5
+    },
+    {
+      "bits": 7359,
+      "outputs": 16384,
+      "offset": 1.0,
+      "lower": 0.8420909194103708,
+      "upper": 0.8588342304429066,
+      "gaussian": 0.8413447460685429
+    }
+  ]
+}

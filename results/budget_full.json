@@ -1,0 +1,240 @@
+{
+  "rows": [
+    {
+      "width": 4,
+      "maps": 343,
+      "profiles": 12,
+      "distance": 1,
+      "coefficient": "128/15",
+      "dual": [
+        "4/15",
+        "2/5",
+        "4/15",
+        "1/15"
+      ],
+      "mixture": [
+        {
+          "symbols": [
+            1,
+            2,
+            5,
+            9
+          ],
+          "probability": "2/15"
+        },
+        {
+          "symbols": [
+            1,
+            2,
+            5,
+            15
+          ],
+          "probability": "2/15"
+        },
+        {
+          "symbols": [
+            1,
+            3,
+            5,
+            10
+          ],
+          "probability": "4/15"
+        },
+        {
+          "symbols": [
+            3,
+            7,
+            12,
+            13
+          ],
+          "probability": "7/15"
+        }
+      ],
+      "residual": 1.3154931366443634e-08
+    },
+    {
+      "width": 5,
+      "maps": 1289,
+      "profiles": 41,
+      "distance": 1,
+      "coefficient": "167/29",
+      "dual": [
+        "0",
+        "15/29",
+        "14/29",
+        "0"
+      ],
+      "mixture": [
+        {
+          "symbols": [
+            1,
+            2,
+            5,
+            6,
+            9
+          ],
+          "probability": "6/29"
+        },
+        {
+          "symbols": [
+            1,
+            2,
+            5,
+            10,
+            13
+          ],
+          "probability": "23/29"
+        }
+      ],
+      "residual": 1.3213139027357101e-08
+    },
+    {
+      "width": 6,
+      "maps": 3120,
+      "profiles": 87,
+      "distance": 2,
+      "coefficient": "140/39",
+      "dual": [
+        "0",
+        "0",
+        "12/13",
+        "1/13"
+      ],
+      "mixture": [
+        {
+          "symbols": [
+            1,
+            2,
+            3,
+            5,
+            10,
+            13
+          ],
+          "probability": "7/13"
+        },
+        {
+          "symbols": [
+            1,
+            2,
+            5,
+            6,
+            9,
+            11
+          ],
+          "probability": "6/13"
+        }
+      ],
+      "residual": 1.3504177331924438e-08
+    },
+    {
+      "width": 7,
+      "maps": 5130,
+      "profiles": 98,
+      "distance": 2,
+      "coefficient": "8/3",
+      "dual": [
+        "0",
+        "0",
+        "4/9",
+        "5/9"
+      ],
+      "mixture": [
+        {
+          "symbols": [
+            1,
+            1,
+            2,
+            3,
+            4,
+            10,
+            12
+          ],
+          "probability": "1"
+        }
+      ],
+      "residual": 1.3562384992837906e-08
+    },
+    {
+      "width": 8,
+      "maps": 7157,
+      "profiles": 102,
+      "distance": 3,
+      "coefficient": "0",
+      "dual": [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "mixture": [
+        {
+          "symbols": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            10,
+            12
+          ],
+          "probability": "1"
+        }
+      ],
+      "residual": 1.1641532182693481e-08
+    }
+  ],
+  "three_layers": [
+    1,
+    2,
+    4,
+    8,
+    11,
+    13,
+    14
+  ],
+  "gates": [
+    [
+      [
+        3,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        6
+      ]
+    ],
+    [
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        2,
+        6
+      ]
+    ],
+    [
+      [
+        0,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ]
+  ]
+}

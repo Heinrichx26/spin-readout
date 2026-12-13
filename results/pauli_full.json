@@ -1,0 +1,724 @@
+{
+  "seed": 219532,
+  "scores": [
+    {
+      "bits": 1,
+      "kind": "coherent",
+      "bases": 24,
+      "quality": 0.6780989529923312,
+      "cost": 8.422284212218745,
+      "trace_error": 2.220446049250313e-16,
+      "mean_error": 6.661620861198134e-16,
+      "relative_second_error": 4.441108075760877e-16
+    },
+    {
+      "bits": 1,
+      "kind": "code",
+      "bases": 24,
+      "quality": 0.8224515923278138,
+      "cost": 4.651861041129719,
+      "trace_error": 4.440892098500626e-16,
+      "mean_error": 4.440892098500626e-16,
+      "relative_second_error": 1.3322676295501878e-15
+    },
+    {
+      "bits": 1,
+      "kind": "ideal",
+      "bases": 24,
+      "quality": 1.0,
+      "cost": 3.0,
+      "trace_error": 4.440892098500626e-16,
+      "mean_error": 2.220446049250313e-16,
+      "relative_second_error": 4.440892098500626e-16
+    },
+    {
+      "bits": 2,
+      "kind": "coherent",
+      "bases": 11520,
+      "quality": 0.3494181972327419,
+      "cost": 37.719452820303125,
+      "trace_error": 6.106226635438361e-16,
+      "mean_error": 1.5543262946374202e-15,
+      "relative_second_error": 1.3322852710540028e-15
+    },
+    {
+      "bits": 2,
+      "kind": "code",
+      "bases": 11520,
+      "quality": 0.4627155700087784,
+      "cost": 17.629174958115403,
+      "trace_error": 8.881784197001252e-16,
+      "mean_error": 8.881784339733465e-16,
+      "relative_second_error": 9.992007221626409e-16
+    },
+    {
+      "bits": 2,
+      "kind": "ideal",
+      "bases": 11520,
+      "quality": 1.0,
+      "cost": 5.0,
+      "trace_error": 3.552713678800501e-15,
+      "mean_error": 1.1102230834468875e-16,
+      "relative_second_error": 1.2795754719869372e-17
+    }
+  ],
+  "moments": [
+    {
+      "outputs": 2,
+      "cases": 1408,
+      "min_gap": 5.551115123125783e-17
+    },
+    {
+      "outputs": 3,
+      "cases": 1408,
+      "min_gap": 0.0045031895854234505
+    },
+    {
+      "outputs": 4,
+      "cases": 1408,
+      "min_gap": 0.003011116121443086
+    },
+    {
+      "outputs": 5,
+      "cases": 1408,
+      "min_gap": 0.009584540953574888
+    },
+    {
+      "outputs": 6,
+      "cases": 1408,
+      "min_gap": 0.0007246445218398526
+    },
+    {
+      "outputs": 7,
+      "cases": 1408,
+      "min_gap": 0.00044948999137699175
+    }
+  ],
+  "noise": 0.125,
+  "rates": [
+    {
+      "outputs": 16,
+      "rate": 0.25,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": 0.0223215548227897,
+      "map_upper": 0.9704303882483103
+    },
+    {
+      "outputs": 16,
+      "rate": 0.3125,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": 0.03064323467734838,
+      "map_upper": 0.9362754422676289
+    },
+    {
+      "outputs": 16,
+      "rate": 0.375,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": 0.0410158315627053,
+      "map_upper": 0.8859211327675212
+    },
+    {
+      "outputs": 16,
+      "rate": 0.4375,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": 0.05392602346090458,
+      "map_upper": 0.8061606933054364
+    },
+    {
+      "outputs": 16,
+      "rate": 0.5,
+      "order": 0.07715309546957931,
+      "converse": 0.0016483685057743155,
+      "random_code": 0.06982270407101863,
+      "map_upper": 0.7180406516802478
+    },
+    {
+      "outputs": 16,
+      "rate": 0.5625,
+      "order": 0.2066700112987365,
+      "converse": 0.010381277514543083,
+      "random_code": 0.08909111706963206,
+      "map_upper": 0.6553928095873403
+    },
+    {
+      "outputs": 16,
+      "rate": 0.625,
+      "order": 0.370507365576404,
+      "converse": 0.028187463936471452,
+      "random_code": 0.11238116067727438,
+      "map_upper": 0.5011827367432601
+    },
+    {
+      "outputs": 16,
+      "rate": 0.6875,
+      "order": 0.5982673220048894,
+      "converse": 0.05799307762491576,
+      "random_code": 0.1403137910337138,
+      "map_upper": 0.42407770032122005
+    },
+    {
+      "outputs": 16,
+      "rate": 0.75,
+      "order": 0.9888366138102233,
+      "converse": 0.10615057529285579,
+      "random_code": 0.17322992390630945,
+      "map_upper": 0.37106798778106753
+    },
+    {
+      "outputs": 16,
+      "rate": 0.8125,
+      "order": 1.0,
+      "converse": 0.1686438102252753,
+      "random_code": 0.21179484620524536,
+      "map_upper": 0.2361341740424975
+    },
+    {
+      "outputs": 16,
+      "rate": 0.875,
+      "order": 1.0,
+      "converse": 0.2311438102252753,
+      "random_code": 0.25677615846373636,
+      "map_upper": 0.1686672671732125
+    },
+    {
+      "outputs": 16,
+      "rate": 0.9375,
+      "order": 1.0,
+      "converse": 0.2936438102252753,
+      "random_code": 0.3078895104150898,
+      "map_upper": 0.13493381373857
+    },
+    {
+      "outputs": 16,
+      "rate": 1.0,
+      "order": 1.0,
+      "converse": 0.3561438102252753,
+      "random_code": 0.36370541966275743,
+      "map_upper": 0.11806708702124874
+    },
+    {
+      "outputs": 64,
+      "rate": 0.25,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": 0.0012310085507277564,
+      "map_upper": 0.9956772404735853
+    },
+    {
+      "outputs": 64,
+      "rate": 0.3125,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": 0.002979601751881066,
+      "map_upper": 0.9751747419774534
+    },
+    {
+      "outputs": 64,
+      "rate": 0.375,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": 0.006409648373246444,
+      "map_upper": 0.9050620707058384
+    },
+    {
+      "outputs": 64,
+      "rate": 0.4375,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": 0.01242488784967587,
+      "map_upper": 0.7501720921052483
+    },
+    {
+      "outputs": 64,
+      "rate": 0.5,
+      "order": 0.07715309546957931,
+      "converse": 0.0016483685057743155,
+      "random_code": 0.0220825666088295,
+      "map_upper": 0.5645854353717189
+    },
+    {
+      "outputs": 64,
+      "rate": 0.5625,
+      "order": 0.2066700112987365,
+      "converse": 0.010381277514543083,
+      "random_code": 0.03655921180232,
+      "map_upper": 0.34066807844271213
+    },
+    {
+      "outputs": 64,
+      "rate": 0.625,
+      "order": 0.370507365576404,
+      "converse": 0.028187463936471452,
+      "random_code": 0.05717648907102184,
+      "map_upper": 0.1871409273009341
+    },
+    {
+      "outputs": 64,
+      "rate": 0.6875,
+      "order": 0.5982673220048894,
+      "converse": 0.05799307762491576,
+      "random_code": 0.08554306157431077,
+      "map_upper": 0.0892637716980935
+    },
+    {
+      "outputs": 64,
+      "rate": 0.75,
+      "order": 0.9888366138102233,
+      "converse": 0.10615057529285579,
+      "random_code": 0.12350056664616746,
+      "map_upper": 0.035333209691972456
+    },
+    {
+      "outputs": 64,
+      "rate": 0.8125,
+      "order": 1.0,
+      "converse": 0.1686438102252753,
+      "random_code": 0.1726318991507438,
+      "map_upper": 0.011107345260723626
+    },
+    {
+      "outputs": 64,
+      "rate": 0.875,
+      "order": 1.0,
+      "converse": 0.2311438102252753,
+      "random_code": 0.2315024493383077,
+      "map_upper": 0.002728398182987091
+    },
+    {
+      "outputs": 64,
+      "rate": 0.9375,
+      "order": 1.0,
+      "converse": 0.2936438102252753,
+      "random_code": 0.2936669356191269,
+      "map_upper": 0.0006107170351453636
+    },
+    {
+      "outputs": 64,
+      "rate": 1.0,
+      "order": 1.0,
+      "converse": 0.3561438102252753,
+      "random_code": 0.3561452584550269,
+      "map_upper": 0.00019431905663715884
+    },
+    {
+      "outputs": 256,
+      "rate": 0.25,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": 2.7786831058211864e-06,
+      "map_upper": 0.9999940554144524
+    },
+    {
+      "outputs": 256,
+      "rate": 0.3125,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": 5.385561582412857e-05,
+      "map_upper": 0.998740889527444
+    },
+    {
+      "outputs": 256,
+      "rate": 0.375,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": 0.000509775680917653,
+      "map_upper": 0.9635104863714087
+    },
+    {
+      "outputs": 256,
+      "rate": 0.4375,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": 0.0025730720472398726,
+      "map_upper": 0.7515769724255594
+    },
+    {
+      "outputs": 256,
+      "rate": 0.5,
+      "order": 0.07715309546957931,
+      "converse": 0.0016483685057743155,
+      "random_code": 0.008203373550623122,
+      "map_upper": 0.33565336246429756
+    },
+    {
+      "outputs": 256,
+      "rate": 0.5625,
+      "order": 0.2066700112987365,
+      "converse": 0.010381277514543083,
+      "random_code": 0.019456297920926683,
+      "map_upper": 0.07576579548578165
+    },
+    {
+      "outputs": 256,
+      "rate": 0.625,
+      "order": 0.370507365576404,
+      "converse": 0.028187463936471452,
+      "random_code": 0.038397381368290656,
+      "map_upper": 0.007218102613147713
+    },
+    {
+      "outputs": 256,
+      "rate": 0.6875,
+      "order": 0.5982673220048894,
+      "converse": 0.05799307762491576,
+      "random_code": 0.0675624091941206,
+      "map_upper": 0.0003641289919558685
+    },
+    {
+      "outputs": 256,
+      "rate": 0.75,
+      "order": 0.9888366138102233,
+      "converse": 0.10615057529285579,
+      "random_code": 0.11052996148496956,
+      "map_upper": 7.659987503684104e-06
+    },
+    {
+      "outputs": 256,
+      "rate": 0.8125,
+      "order": 1.0,
+      "converse": 0.1686438102252753,
+      "random_code": 0.16866667029386817,
+      "map_upper": 9.438586070962237e-08
+    },
+    {
+      "outputs": 256,
+      "rate": 0.875,
+      "order": 1.0,
+      "converse": 0.2311438102252753,
+      "random_code": 0.23114381063784323,
+      "map_upper": 4.655846216001278e-10
+    },
+    {
+      "outputs": 256,
+      "rate": 0.9375,
+      "order": 1.0,
+      "converse": 0.2936438102252753,
+      "random_code": 0.2936438102252805,
+      "map_upper": 1.1390099723992016e-12
+    },
+    {
+      "outputs": 256,
+      "rate": 1.0,
+      "order": 1.0,
+      "converse": 0.3561438102252753,
+      "random_code": 0.35614381022527425,
+      "map_upper": 1.4258097287392433e-15
+    },
+    {
+      "outputs": 1024,
+      "rate": 0.25,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": 2.4097650741099915e-14,
+      "map_upper": null
+    },
+    {
+      "outputs": 1024,
+      "rate": 0.3125,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": 1.7667969046309493e-09,
+      "map_upper": null
+    },
+    {
+      "outputs": 1024,
+      "rate": 0.375,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": 4.563961102632611e-06,
+      "map_upper": null
+    },
+    {
+      "outputs": 1024,
+      "rate": 0.4375,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": 0.0004160954531234746,
+      "map_upper": null
+    },
+    {
+      "outputs": 1024,
+      "rate": 0.5,
+      "order": 0.07715309546957931,
+      "converse": 0.0016483685057743155,
+      "random_code": 0.003841692586498465,
+      "map_upper": null
+    },
+    {
+      "outputs": 1024,
+      "rate": 0.5625,
+      "order": 0.2066700112987365,
+      "converse": 0.010381277514543083,
+      "random_code": 0.013467967367773576,
+      "map_upper": null
+    },
+    {
+      "outputs": 1024,
+      "rate": 0.625,
+      "order": 0.370507365576404,
+      "converse": 0.028187463936471452,
+      "random_code": 0.031630719364175885,
+      "map_upper": null
+    },
+    {
+      "outputs": 1024,
+      "rate": 0.6875,
+      "order": 0.5982673220048894,
+      "converse": 0.05799307762491576,
+      "random_code": 0.06123246531496179,
+      "map_upper": null
+    },
+    {
+      "outputs": 1024,
+      "rate": 0.75,
+      "order": 0.9888366138102233,
+      "converse": 0.10615057529285579,
+      "random_code": 0.10727327056561006,
+      "map_upper": null
+    },
+    {
+      "outputs": 1024,
+      "rate": 0.8125,
+      "order": 1.0,
+      "converse": 0.1686438102252753,
+      "random_code": 0.16864381022601974,
+      "map_upper": null
+    },
+    {
+      "outputs": 1024,
+      "rate": 0.875,
+      "order": 1.0,
+      "converse": 0.2311438102252753,
+      "random_code": 0.23114381022527464,
+      "map_upper": null
+    },
+    {
+      "outputs": 1024,
+      "rate": 0.9375,
+      "order": 1.0,
+      "converse": 0.2936438102252753,
+      "random_code": 0.29364381022527464,
+      "map_upper": null
+    },
+    {
+      "outputs": 1024,
+      "rate": 1.0,
+      "order": 1.0,
+      "converse": 0.3561438102252753,
+      "random_code": 0.35614381022527464,
+      "map_upper": null
+    },
+    {
+      "outputs": 4096,
+      "rate": 0.25,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": -1.4180793302532248e-15,
+      "map_upper": null
+    },
+    {
+      "outputs": 4096,
+      "rate": 0.3125,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": -1.4180793302532248e-15,
+      "map_upper": null
+    },
+    {
+      "outputs": 4096,
+      "rate": 0.375,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": 9.132668953976218e-12,
+      "map_upper": null
+    },
+    {
+      "outputs": 4096,
+      "rate": 0.4375,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": 3.586539548687139e-05,
+      "map_upper": null
+    },
+    {
+      "outputs": 4096,
+      "rate": 0.5,
+      "order": 0.07715309546957931,
+      "converse": 0.0016483685057743155,
+      "random_code": 0.002385397049902166,
+      "map_upper": null
+    },
+    {
+      "outputs": 4096,
+      "rate": 0.5625,
+      "order": 0.2066700112987365,
+      "converse": 0.010381277514543083,
+      "random_code": 0.0113833767826143,
+      "map_upper": null
+    },
+    {
+      "outputs": 4096,
+      "rate": 0.625,
+      "order": 0.370507365576404,
+      "converse": 0.028187463936471452,
+      "random_code": 0.029286086172172484,
+      "map_upper": null
+    },
+    {
+      "outputs": 4096,
+      "rate": 0.6875,
+      "order": 0.5982673220048894,
+      "converse": 0.05799307762491576,
+      "random_code": 0.05903654023033969,
+      "map_upper": null
+    },
+    {
+      "outputs": 4096,
+      "rate": 0.75,
+      "order": 0.9888366138102233,
+      "converse": 0.10615057529285579,
+      "random_code": 0.10645280207837741,
+      "map_upper": null
+    },
+    {
+      "outputs": 4096,
+      "rate": 0.8125,
+      "order": 1.0,
+      "converse": 0.1686438102252753,
+      "random_code": 0.16864381022527378,
+      "map_upper": null
+    },
+    {
+      "outputs": 4096,
+      "rate": 0.875,
+      "order": 1.0,
+      "converse": 0.2311438102252753,
+      "random_code": 0.23114381022527375,
+      "map_upper": null
+    },
+    {
+      "outputs": 4096,
+      "rate": 0.9375,
+      "order": 1.0,
+      "converse": 0.2936438102252753,
+      "random_code": 0.29364381022527375,
+      "map_upper": null
+    },
+    {
+      "outputs": 4096,
+      "rate": 1.0,
+      "order": 1.0,
+      "converse": 0.3561438102252753,
+      "random_code": 0.35614381022527375,
+      "map_upper": null
+    },
+    {
+      "outputs": 16384,
+      "rate": 0.25,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": -4.3194640089281715e-16,
+      "map_upper": null
+    },
+    {
+      "outputs": 16384,
+      "rate": 0.3125,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": -4.3194640089281715e-16,
+      "map_upper": null
+    },
+    {
+      "outputs": 16384,
+      "rate": 0.375,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": -4.3194640089281715e-16,
+      "map_upper": null
+    },
+    {
+      "outputs": 16384,
+      "rate": 0.4375,
+      "order": 0.0,
+      "converse": -0.0,
+      "random_code": 4.1972230538737644e-07,
+      "map_upper": null
+    },
+    {
+      "outputs": 16384,
+      "rate": 0.5,
+      "order": 0.07715309546957931,
+      "converse": 0.0016483685057743155,
+      "random_code": 0.0018883537674779024,
+      "map_upper": null
+    },
+    {
+      "outputs": 16384,
+      "rate": 0.5625,
+      "order": 0.2066700112987365,
+      "converse": 0.010381277514543083,
+      "random_code": 0.010691870545117737,
+      "map_upper": null
+    },
+    {
+      "outputs": 16384,
+      "rate": 0.625,
+      "order": 0.370507365576404,
+      "converse": 0.028187463936471452,
+      "random_code": 0.02852275385244615,
+      "map_upper": null
+    },
+    {
+      "outputs": 16384,
+      "rate": 0.6875,
+      "order": 0.5982673220048894,
+      "converse": 0.05799307762491576,
+      "random_code": 0.05831428556565735,
+      "map_upper": null
+    },
+    {
+      "outputs": 16384,
+      "rate": 0.75,
+      "order": 0.9888366138102233,
+      "converse": 0.10615057529285579,
+      "random_code": 0.10623765196563661,
+      "map_upper": null
+    },
+    {
+      "outputs": 16384,
+      "rate": 0.8125,
+      "order": 1.0,
+      "converse": 0.1686438102252753,
+      "random_code": 0.16864381022527483,
+      "map_upper": null
+    },
+    {
+      "outputs": 16384,
+      "rate": 0.875,
+      "order": 1.0,
+      "converse": 0.2311438102252753,
+      "random_code": 0.2311438102252748,
+      "map_upper": null
+    },
+    {
+      "outputs": 16384,
+      "rate": 0.9375,
+      "order": 1.0,
+      "converse": 0.2936438102252753,
+      "random_code": 0.2936438102252748,
+      "map_upper": null
+    },
+    {
+      "outputs": 16384,
+      "rate": 1.0,
+      "order": 1.0,
+      "converse": 0.3561438102252753,
+      "random_code": 0.3561438102252748,
+      "map_upper": null
+    }
+  ]
+}

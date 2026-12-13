@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying work when using these results."
+title: "How Connectivity Limits Two-Layer Readout of Spin Correlations: Code and Numerical Results"
+type: software
+authors:
+  - family-names: Lu
+    given-names: Yanhong
+repository-code: "https://github.com/Heinrichx26/spin-readout"
+version: "1.0.0"
+license: MIT
